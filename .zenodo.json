@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20092: New Technologies to Improve Healthcare in Low- and Middle-Income Countries",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20092: New Technologies to Improve Healthcare in LMICs (Dinh et al., Wellcome Open Res. 2020)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "global-health",
+    "lmic-healthcare",
+    "frugal-technology",
+    "hlth-20092"
+  ]
+}
