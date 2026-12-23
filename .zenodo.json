@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20092: New Technologies to Improve Healthcare in Low- and Middle-Income Countries",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20092: New Technologies to Improve Healthcare in LMICs (Dinh et al., Wellcome Open Res. 2020)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20092: New Technologies to Improve Healthcare in Low- and Middle-Income Countries",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20092</strong> (Minh Ngoc Dinh, Joseph Nygate, Van Hoang Minh Tu, C. Louise Thwaites, and Global Grand Challenges Event Vietnam Group, <em>New technologies to improve healthcare in low- and middle-income countries: Global Grand Challenges satellite event, Oxford University Clinical Research Unit, Ho Chi Minh City</em>, <em>Wellcome Open Research</em>, 2020, DOI: 10.12688/wellcomeopenres.16008.2), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>New Technologies to Improve Healthcare in Low- and Middle-Income Countries</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>low_cost_wearable_monitoring_reach_expansion</code> (low cost wearable monitoring reach expansion) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (2) <code>triage_decision_support_delay_reduction</code> shows that for cohort scale <code>g &gt; 0</code>, lowering the adverse rate from <code>t0</code> to <code>t1</code> (<code>t1 &lt; t0</code>) yields an exact reduction of <code>g(t0 − t1) &gt; 0</code>; (3) <code>lmic_frugal_tech_sustainability_threshold</code> characterizes the net-benefit threshold <code>0 &lt; s·L − cT ↔ cT &lt; s·L</code>; (4) <code>lmic_hospital_network_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · h0 i) &lt; finSum (fun i =&gt; N i · h1 i)</code>). A concrete exact-rational witness <code>lmic_healthcare_technologies_witness</code> over <code>RatQ</code> verifies <code>B = 6000, p0 = 150, p1 = 30</code> satisfying <code>B / p1 − B / p0 = 160 ∧ B / p0 &lt; B / p1</code>.</p><p>All proofs are machine-checked in <code>LMICHealthcareTechnologiesResolution.lean</code> (1,165 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20092-lmic-healthcare-technologies-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "lmic-healthcare",
     "frugal-technology",
     "hlth-20092"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.12688/wellcomeopenres.16008.2",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
